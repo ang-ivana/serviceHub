@@ -101,3 +101,8 @@ filtersBtn.addEventListener("click", (e) => {
   overlay.classList.add("js-block")
 })
 
+//Change year automatically
+const year = document.getElementById('year');
+if(year) {
+  year.textContent = new Date().getFullYear();
+}
